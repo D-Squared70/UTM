@@ -1,0 +1,33 @@
+{
+  "name": "gl-attribution",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@9.1.1",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "workspaces": [
+    "packages/*",
+    "services/*",
+    "apps/*",
+    "db"
+  ],
+  "scripts": {
+    "clean": "rm -rf node_modules pnpm-lock.yaml",
+    "lint": "pnpm exec eslint . --ext .ts,.tsx,.js,.jsx",
+    "format": "pnpm exec prettier --write .",
+    "test": "pnpm exec vitest --run"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "@typescript-eslint/eslint-plugin": "^7.9.0",
+    "@typescript-eslint/parser": "^7.9.0",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.2.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0",
+    "@vitest/coverage-v8": "^1.6.0"
+  }
+}

@@ -1,0 +1,4 @@
+# CODEOWNERS enforces review from the attribution maintainers on critical paths.
+/services/** @GradientLabs/attribution-maintainers
+/packages/** @GradientLabs/attribution-maintainers
+/db/** @GradientLabs/attribution-maintainers
